@@ -1,1 +1,1 @@
-neetoUI UI and a11y audit. 
+neetoUI and a11y audit. 
