@@ -11,9 +11,38 @@ Additionally, you may give a description of your modal with the `aria-describedb
 The modal does not need `aria-describedby` if there is no static text that describes it.
 
 ```
-<Modal aria-labelledby="modal-title" aria-describedby="modal-description">
-  <h2 id="modal-title">My Title</h2>
-  <p id="modal-description">My Description</p>
+<Modal
+  aria-labelledby="dialog1Title"
+  aria-describedby="dialog1Desc"
+  isOpen={showModalExtraSmall}
+  onClose={() => setShowModalExtraSmall(false)}
+  size="xs"
+>
+  <Modal.Header>
+    <Typography style="h2" id="dialog1Title">
+      They're creepy & they're kooky
+    </Typography>
+  </Modal.Header>
+  <Modal.Body>
+    <Typography style="body2" lineHeight="normal" id="dialog1Desc">
+      Somewhere out in space live The Herculoids! Zok, the laser-ray dragon!
+      Igoo, the giant rock ape! Tundro, the tremendous!
+    </Typography>
+  </Modal.Body>
+  <Modal.Footer className="space-x-2">
+    <Button
+      icon={Check}
+      size="large"
+      label="Continue"
+      onClick={() => setShowModalExtraSmall(false)}
+    />
+    <Button
+      style="text"
+      size="large"
+      label="Cancel"
+      onClick={() => setShowModalExtraSmall(false)}
+    />
+  </Modal.Footer>
 </Modal>
 ```
 
