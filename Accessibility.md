@@ -8,6 +8,8 @@ Be sure to add `aria-labelledby="id..."`, referencing the modal title, to the Mo
 
 Additionally, you may give a description of your modal with the `aria-describedby="id..."` prop on the Modal.
 
+The modal does not need `aria-describedby` if there is no static text that describes it.
+
 ```
 <Modal aria-labelledby="modal-title" aria-describedby="modal-description">
   <h2 id="modal-title">My Title</h2>
@@ -22,5 +24,7 @@ Keep in mind that a "modal window" overlays on either the primary window or anot
 Read More
 
 (WAI-ARIA: https://www.w3.org/TR/wai-aria-practices/#dialog_modal)
+
+https://www.w3.org/TR/wai-aria-practices/examples/dialog-modal/dialog.html
 
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/dialog_role
