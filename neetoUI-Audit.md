@@ -36,6 +36,16 @@ Cancel - [text - large Button](https://neetoui.netlify.app/?path=/story/componen
 
 `8px`
 
+**Loading state**
+
+Modal
+
+Currently, we are providing a boolean `loading` prop, but we are using an empty UI state for this.
+
+Alert
+
+PageLoader
+
 ### 2. Pane
 
 **Pane Close Button**
@@ -51,3 +61,7 @@ Cancel - [text - large Button](https://neetoui.netlify.app/?path=/story/componen
 **Pane Footer Buttons spacing**
 
 `8px`
+
+**Loading state**
+
+Currently, we are providing a boolean `loading` prop, but we are using an empty UI state for this.
