@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/86587984/188153743-18c70100-68ca-43b4-804f-0a024bfee4af.png)
+
+
 Hello, Team.
 
 We have been working on a new design system for neeto for a few months and it will be ready to publish in the coming days.
